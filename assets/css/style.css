@@ -1,0 +1,141 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Poppins", sans-serif;
+}
+
+.logo-x {
+    background: linear-gradient(135deg,
+            #11d9ff 0%,
+            #008cff 30%,
+            #0645e8 55%,
+            #3424f5 75%,
+            #a62cff 100%);
+
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.social-icon a {
+    text-decoration: none;
+    color: rgb(28, 28, 28);
+    transition: all linear 0.2s;
+
+}
+
+.social-icon a:hover {
+    color: rgb(0, 100, 232);
+    transform: translatey(-2px);
+}
+
+.nav-link {
+    color: black;
+    letter-spacing: 0.8px;
+    transition: all linear 0.2s;
+    position: relative;
+}
+
+.nav-link::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -1px;
+    width: 0;
+    height: 3px;
+    background-color: #ffd700;
+    transition: all linear 0.2s
+}
+
+.nav-link:hover::after {
+    width: 100%;
+}
+
+.home-page {
+    background-color:
+        #F5DF4E;
+
+    height: 93vh;
+}
+
+.profile-img img {
+    border: 10px solid white;
+}
+
+.bg-warning {
+    background-color: #f5df4eed !important;
+}
+
+.text-warning {
+    color: #f5df4eed !important;
+}
+
+.abhi {
+    position: relative;
+}
+
+.abhi::after {
+
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 2px;
+    background-color: #f5df4e;
+    height: 3px;
+    width: 100%;
+
+
+}
+
+.sub-about {
+    margin-top: 60px;
+}
+
+.experience h1 {
+    font-size: 120px;
+}
+
+.progress {
+    height: 8px;
+}
+
+.work-section {
+
+    background-color: rgba(0, 0, 0, 0.369);
+    min-height: 500px;
+    background-image: url("../image/Anime\ Study\ Background\ for\ Creative\ YouTube\ Banners\ _\ Download\ Free\ Now.jpeg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.accordion-item {
+    border: none;
+}
+
+.effect-translate {
+    transition: all linear 0.2s;
+}
+
+.effect-translate:hover {
+    transform: translateY(-4px);
+}
+
+.view-btn {
+    transition: all linear 0.2s;
+}
+
+.view-btn:hover {
+    color: black !important;
+    cursor: pointer;
+    box-shadow: 0 0 10px rgb(137, 135, 135);
+    background-color: white !important;
+}
